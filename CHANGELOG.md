@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.3 — Pelican Panel v1.0.0-rc.5 compatibility
+
+- Target rc.5 exactly and bump package, marker, automated checks and release metadata.
+- Verify the upstream native theme, settings, theme service and persistence contracts are unchanged from rc.4.
+- Preserve active-theme CSS isolation, Filament styles, light/dark palettes and existing settings.
+- No core modifications, migrations or new dependencies. Live rc.5 panel testing remains pending.
+
+
 ## 0.5.2 — Pelican Panel v1.0.0-rc.4 compatibility
 
 - Declare exact compatibility with Pelican Panel v1.0.0-rc.4, released 19 November 2026; an rc.3-only manifest would otherwise be marked incompatible after upgrading the panel.
