@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.4 — Pelican Panel 1.x compatibility
+
+- Declare `panel_version: ^1.0.0`, keeping plugin API 1.
+- Preserve native theme selection, scoped glass CSS and existing settings.
+- Theme and settings contracts are unchanged between rc.5 and 1.0.0. Live panel verification remains pending.
+
 ## 0.5.3 — Pelican Panel v1.0.0-rc.5 compatibility
 
 - Target rc.5 exactly and bump package, marker, automated checks and release metadata.

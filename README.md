@@ -1,22 +1,22 @@
 # Aurora Glass
 
-Pelican Panel appearance plugin. Version `0.5.3`, supporting the native theme picker.
+Pelican Panel appearance plugin. Version `0.5.4`, supporting the native theme picker.
 
 ## Requirements
 
-**v0.5.3 adds Pelican rc.5 compatibility.** It retains the glass-surface fix from v0.5.1 and all existing appearance settings; no reset or migration is required.
+**v0.5.4 adds Pelican 1.x compatibility.** It retains the glass-surface fix from v0.5.1 and all existing appearance settings; no reset or migration is required.
 
 
-- Pelican Panel **v1.0.0-rc.5**, plugin API `1`, `HasTheme`, `HasPluginSettings` and `EnvironmentWriterTrait`.
+- Pelican Panel **v^1.0.0**, plugin API `1`, `HasTheme`, `HasPluginSettings` and `EnvironmentWriterTrait`.
 - Filament 5 component structure and CSS hooks targeted by the implementation.
 - Pelican's PHP and Laravel dependencies. Node.js 22+ and Yarn/Corepack are required on the panel host to build theme assets at installation.
 - A current browser supporting CSS `color-mix()` and `:has()`. Blur uses `backdrop-filter`, with a solid-surface fallback.
 
-The manifest targets **Pelican `1.0.0-rc.5` exactly**, matching the panel's strict plugin version check. On rc.3, keep **Aurora Glass v0.5.1**; on rc.2, keep **v0.4.2**. Do not bypass the manifest's compatibility check.
+The manifest targets **Pelican `^1.0.0` **, allowing stable 1.x releases below 2.0.0. On rc.5, keep **Aurora Glass v0.5.3**; on rc.3, keep **Aurora Glass v0.5.1**; on rc.2, keep **v0.4.2**. Do not bypass the manifest's compatibility check.
 
 ## Installation
 
-1. Import `Aurora-Glass-0.5.3.zip` from Pelican's **Administration → Plugins** (not the source ZIP).
+1. Import `Aurora-Glass-0.5.4.zip` from Pelican's **Administration → Plugins** (not the source ZIP).
 2. Complete installation, enable **Aurora Glass**, and select it in the native theme picker from your user menu/profile. An administrator can also set or force it as the default.
 3. Open Aurora's plugin settings, save the appearance configuration and reload the page.
 4. Select a different theme or **No theme** to verify Aurora's appearance is removed.
@@ -39,7 +39,7 @@ See [configuration reference](docs/CONFIGURATION.md).
 
 ## Runtime
 
-Pelican rc.5 keeps the official four-method `HasTheme` contract and active-only theme hooks. This release updates compatibility metadata without changing the established glass stylesheet. Pelican remains responsible for the native Filament CSS and the user/admin theme picker.
+Pelican 1.x keeps the official four-method `HasTheme` contract and active-only theme hooks. This release updates compatibility metadata without changing the established glass stylesheet. Pelican remains responsible for the native Filament CSS and the user/admin theme picker.
 
 
 - Loaded in the `app`, `admin` and `server` panels.
@@ -50,7 +50,7 @@ Pelican rc.5 keeps the official four-method `HasTheme` contract and active-only 
 
 ## Updating and removal
 
-For older v0.4.0 installations, export any customized database settings before upgrading (see [upgrade guide](docs/UPGRADING.md)). On rc.5, update through Pelican's plugin management screen with `Aurora-Glass-0.5.3.zip`; verify the saved appearance afterward.
+For older v0.4.0 installations, export any customized database settings before upgrading (see [upgrade guide](docs/UPGRADING.md)). On 1.0.0, update through Pelican's plugin management screen with `Aurora-Glass-0.5.4.zip`; verify the saved appearance afterward.
 
 Switching away or disabling the plugin stops Aurora's styling while retaining `AURORA_GLASS_*` settings in `.env`. Uninstalling does not remove those keys. An old v0.4.0 settings table, if present, is not accessed or removed.
 
@@ -79,4 +79,4 @@ Screenshots show the installed dark appearance. Names, icons and third-party plu
 
 ## Release downloads
 
-The [v0.5.3 Release](https://github.com/BernyCampos/Aurora-Glass/releases/tag/v0.5.3) provides the installable ZIP, source ZIP, `SHA256SUMS.txt` and an `update.json` for the exact rc.5 target. GitHub Actions checks both PHP 8.4/8.5 syntax and theme isolation before publication. Real rc.5 staging checks of theme switching, administration, app, server, installing, upgrading and uninstalling are still recommended.
+The [v0.5.4 Release](https://github.com/BernyCampos/Aurora-Glass/releases/tag/v0.5.4) provides the installable ZIP, source ZIP, `SHA256SUMS.txt` and an `update.json` for the 1.0.0 update target. GitHub Actions checks both PHP 8.4/8.5 syntax and theme isolation before publication. Real 1.0.0 staging checks of theme switching, administration, app, server, installing, upgrading and uninstalling are still recommended.
