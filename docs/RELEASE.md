@@ -1,3 +1,16 @@
+# Aurora Glass v0.5.4 — Pelican 1.x compatibility
+
+**Panel constraint:** `^1.0.0` · **Plugin API:** 1 · **Panels:** admin, app, server.
+
+- Allow stable Pelican 1.x versions, excluding 2.0.0.
+- Keep native theme selection, Filament base CSS and appearance settings intact. No core changes, migrations or new dependencies.
+- The official theme and settings contracts are unchanged from rc.5 to 1.0.0.
+- Run automated syntax, CSS, theme isolation and archive checks before release. Live 1.0.0 and later minor version validation remains pending.
+
+Install `Aurora-Glass-0.5.4.zip`. The update feed lists the 1.0.0 target; Pelican Hub publication is separate. Use v0.5.3 on rc.5.
+
+## Previous release
+
 # Aurora Glass v0.5.3 — Pelican Panel rc.5 compatibility
 
 **Target:** Pelican Panel `1.0.0-rc.5` (6 December 2026), plugin API 1 and the `app`, `admin` and `server` panels.

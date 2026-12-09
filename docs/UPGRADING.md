@@ -42,6 +42,6 @@ Pelican Panel v1.0.0-rc.4 was released on 19 November 2026. Aurora Glass v0.5.1 
 
 Back up your current settings before updating, upgrade the panel using its official procedure, then update Aurora through the native plugin manager with `Aurora-Glass-0.5.2.zip`. Verify Aurora is selected in the native theme picker and check the console, files, forms and glass cards in dark and light appearance. If you remain on rc.3, keep Aurora Glass v0.5.1; do not edit the version constraint manually. This release does not alter Pelican core files or perform migrations.
 
-## Aurora Glass v0.5.3 for Pelican rc.5
+## Aurora Glass v0.5.4 for Pelican 1.0.0
 
-Pelican Panel v1.0.0-rc.5 was released on 6 December 2026. This update adjusts the exact compatibility target without changing saved appearance settings. Back up settings, update through Pelican's plugin manager, then check account devices and 2FA, schedule forms, file list/Monaco and mobile console on staging. Keep Aurora v0.5.2 for rc.4.
+Pelican Panel v^1.0.0 was released on 6 December 2026. This update adjusts the exact compatibility target without changing saved appearance settings. Back up settings, update through Pelican's plugin manager, then check account devices and 2FA, schedule forms, file list/Monaco and mobile console on staging. Keep Aurora v0.5.2 for rc.4.

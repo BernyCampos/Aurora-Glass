@@ -2,7 +2,7 @@
   "id": "aurora-glass",
   "name": "Aurora Glass",
   "author": "BernyC",
-  "version": "0.5.3",
+  "version": "0.5.4",
   "description": "Adaptive light and dark glass, independent palettes and integrated server cards.",
   "category": "theme",
   "update_url": "https://pelican.dev/plugins/aurora-glass/update.json",
@@ -14,5 +14,5 @@
     "admin",
     "server"
   ],
-  "panel_version": "1.0.0-rc.5"
+  "panel_version": "^1.0.0"
 }
